@@ -15,28 +15,7 @@
 * **Hình thoi:** Điều kiện rẽ nhánh
 * **Mũi tên:** Hướng đi + nhãn rõ ràng
 
-```text
-(Bắt đầu: Xem đơn hàng)
-        |
-        v
-[Bấm "Đổi địa chỉ"]
-        |
-        v
-<Tài xế đã lấy hàng chưa?>
-   |-- Rồi --> [Khóa nút đổi + Gợi ý gọi tài xế/tổng đài] --> (Kết thúc)
-   |
-   +-- Chưa (Chờ xác nhận / Đang chuẩn bị)
-        |
-        v
-[Nhập địa chỉ mới] --(Hủy / Quay lại)--> [Giữ địa chỉ cũ] --> (Kết thúc)
-        |
-        v (Xác nhận)
-<Khoảng cách <= 5 km?>
-   |-- Không --> [Báo lỗi quá 5 km] --(Chọn lại địa chỉ)--> (Quay về ô Nhập địa chỉ mới)
-   |
-   +-- Có ----> [Cập nhật địa chỉ] --> [Cập nhật thành công] --> (Kết thúc)
-
-```
+<img width="1041" height="400" alt="image" src="https://github.com/user-attachments/assets/47363ea5-d986-402c-a7c6-b86e20640d1a" />
 
 ---
 
@@ -44,4 +23,5 @@
 
 * **Câu thông báo:** Xa quán 7,2 km (vượt 5 km). Vui lòng chọn lại địa chỉ gần hơn.
 * **Số ký tự:** **66 / 80 ký tự**.
+
 
